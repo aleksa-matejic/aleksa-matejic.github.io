@@ -1523,3 +1523,41 @@ ul.icons li .icon-large:before {
 .icon-user-md {
   *zoom: expression( this.runtimeStyle['zoom'] = '1', this.innerHTML = '&#xf200;&nbsp;');
 }
+
+/* Work experience */
+.experience-entry + .experience-entry {
+  border-top: 1px solid #dddddd;
+  margin-top: 22px;
+  padding-top: 22px;
+}
+.experience-entry h4 {
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 4px;
+}
+.experience-entry p {
+  line-height: 1.5;
+}
+.experience-entry .experience-dates {
+  color: #595959;
+  font-size: 13px;
+}
+.experience-entry .experience-project a {
+  border-bottom: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.experience-entry .experience-summary {
+  font-family: Alice, Georgia, serif;
+  margin-top: 9px;
+}
+.experience-entry ul {
+  list-style: disc;
+  margin: 7px 0 0 1.3em;
+}
+.experience-entry li {
+  line-height: 1.55;
+}
+.experience-entry li + li {
+  margin-top: 4px;
+}
