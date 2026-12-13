@@ -1549,6 +1549,7 @@ ul.icons li .icon-large:before {
 }
 .experience-entry .experience-summary {
   font-family: Alice, Georgia, serif;
+  font-style: italic;
   margin-top: 9px;
 }
 .experience-entry ul {
