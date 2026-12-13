@@ -1562,3 +1562,7 @@ ul.icons li .icon-large:before {
 .experience-entry li + li {
   margin-top: 4px;
 }
+
+.experience-duration {
+  font-weight: 700;
+}
