@@ -108,6 +108,9 @@ p {
   text-indent: 0px;
   line-height: 30px;
 }
+.welcome + .welcome {
+  margin-top: 12px;
+}
 .auth {
   text-align: right;
   font-size: 16px;
