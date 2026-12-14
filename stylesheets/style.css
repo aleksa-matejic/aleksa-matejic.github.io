@@ -111,6 +111,31 @@ p {
 .welcome + .welcome {
   margin-top: 12px;
 }
+.domain-details {
+  margin-top: 12px;
+}
+.domain-details summary {
+  cursor: pointer;
+  color: #595959;
+  font-size: 14px;
+  line-height: 1.5;
+  list-style: none;
+}
+.domain-details summary::-webkit-details-marker {
+  display: none;
+}
+.domain-details summary::before {
+  content: "+ ";
+}
+.domain-details[open] summary::before {
+  content: "– ";
+}
+.domain-details summary:hover {
+  color: #000;
+}
+.domain-details .welcome {
+  margin-top: 12px;
+}
 .auth {
   text-align: right;
   font-size: 16px;
@@ -1533,7 +1558,9 @@ ul.icons li .icon-large:before {
   margin-top: 22px;
   padding-top: 22px;
 }
-.experience-entry h4 {
+.experience-entry h4,
+.education-entry h4,
+.skills h4 {
   font-weight: 700;
   line-height: 1.35;
   margin: 0 0 4px;
@@ -1568,4 +1595,17 @@ ul.icons li .icon-large:before {
 
 .experience-duration {
   font-weight: 700;
+}
+
+/* Education */
+.education-entry + .education-entry {
+  border-top: 1px solid #dddddd;
+  margin-top: 22px;
+  padding-top: 22px;
+}
+.education-entry .education-meta {
+  color: #595959;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
 }
