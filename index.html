@@ -1,44 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<title>Aleksa Matejić</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<link href="stylesheets/bootstrap.min.css" rel="stylesheet">
-		<link href="stylesheets/style.css" rel="stylesheet">
-		<link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Alice" />
-		<noscript>
-			<style type="text/css">
-				body {
-					display: block;
-				}
-			</style>
-		</noscript>
-		<link rel="apple-touch-icon-precomposed" sizes="144x144" href="ico/apple-touch-icon-144-precomposed.png">
-		<link rel="apple-touch-icon-precomposed" sizes="114x114" href="ico/apple-touch-icon-114-precomposed.png">
-		<link rel="apple-touch-icon-precomposed" sizes="72x72" href="ico/apple-touch-icon-72-precomposed.png">
-		<link rel="apple-touch-icon-precomposed" href="ico/apple-touch-icon-57-precomposed.png">
-	</head>
-	<body>
-		<section class="container">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aleksa Matejić — Senior Full Stack Developer</title>
+<style>
+:root{color-scheme:light dark;--bg:#e8eff8;--paper:#fff;--bar:#f3f6fa;--ink:#182537;--soft:#495e75;--blue:#175ead;--green:#087353;--line:#d8e1ec}
+@media(prefers-color-scheme:dark){
+:root{--bg:#0b111b;--paper:#151d29;--bar:#1d2838;--ink:#edf4ff;--soft:#b1c1d5;--blue:#83bbff;--green:#65dfb0;--line:#334257}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:970px;margin:5vw auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 54px #09285114}
+.bar,h2,time,.role{font:600 .875rem/1.5 'DejaVu Sans Mono',monospace}
+.bar{display:flex;align-items:center;gap:12px;background:var(--bar);padding:13px 5%;border-bottom:1px solid var(--line);color:var(--soft)}
+.logo{background:#2865ad;color:white;border-radius:50% 50% 50% 4px;width:30px;text-align:center;line-height:30px}
+
+header,.grid{margin:0 6%}
+header{padding:42px 0 30px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);letter-spacing:-.055em;line-height:1.1;margin:0}
+.role{color:var(--blue);font-size:1.15rem;margin:8px 0 18px}
+.role:after{content:"";display:inline-block;background:currentColor;width:.55em;height:1em;vertical-align:-.12em;margin-left:6px}
+p{margin:6px 0;color:var(--soft);max-width:67ch}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:6%;padding-bottom:42px}
+section{margin-top:30px}
+h2{font-size:1rem;color:var(--blue);margin:0 0 15px}
+h2:before{content:"$ ";color:var(--green)}
+h3{font-size:1.06rem;line-height:1.4;margin:0}
+time{color:var(--green);font-size:.8rem;display:block;margin-bottom:4px}
+article+article{margin-top:22px}
+aside{font-size:.94rem;overflow-wrap:anywhere}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover,a:focus-visible{color:var(--green)}
+.education-entry h3{font-weight:400}
+#brief dt time{display:inline;margin:0;white-space:nowrap}
+dt{font-weight:650;margin-top:12px}
+dd{margin:2px 0;color:var(--soft)}
+@media screen and (max-width:740px){
+main{margin:0;border:0;border-radius:0}
+.grid{display:flex;flex-direction:column}
+header{padding:30px 0 20px}
+.bar{font-size:.7rem}.bar{gap:7px;flex-wrap:wrap}}
+@media screen{
+:root:has(#light:checked){color-scheme:light;--bg:#e8eff8;--paper:#fff;--bar:#f3f6fa;--ink:#182537;--soft:#495e75;--blue:#175ead;--green:#087353;--line:#d8e1ec}
+:root:has(#dark:checked){color-scheme:dark;--bg:#0b111b;--paper:#151d29;--bar:#1d2838;--ink:#edf4ff;--soft:#b1c1d5;--blue:#83bbff;--green:#65dfb0;--line:#334257}
+}
+.bar{flex-wrap:wrap}
+fieldset{display:flex;min-width:0;padding:3px;margin:0 0 0 auto;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+legend,fieldset input{position:absolute;width:1px;height:1px;margin:0;padding:0;clip-path:inset(50%);overflow:hidden}
+label{cursor:pointer}
+label span{display:block;padding:6px 10px;font-size:.78rem;border-radius:5px}
+label:hover span{ text-decoration:underline }
+input:checked+span{background:var(--blue);color:var(--paper)}
+input:focus-visible+span{outline:2px solid var(--green);outline-offset:2px}
+@media(forced-colors:active){input:checked+span{text-decoration:underline}}
+@media screen and (max-width:600px){
+fieldset{width:100%}label{flex:1;text-align:center}
+}
+@page{margin:12mm}
+@media print{
+:root{color-scheme:light;--paper:white;--ink:black;--soft:#263443;--blue:#154d87;--green:#145743;--line:#bbb}
+body{background:white;font-size:10pt;line-height:1.32}
+main{margin:0;border:0;box-shadow:none;overflow:visible}
+.bar,.role:after{display:none}
+header,.grid{margin:0;padding:0 0 12pt}
+h1{font-size:30pt}.role{margin:4pt 0 8pt}
+section{margin-top:10pt}article+article{margin-top:9pt}dt{margin-top:6pt}p{margin:4px 0}h3{line-height:1.2}article{break-inside:avoid}
+aside{font-size:9pt}h3,h2{font-size:10.5pt}h2{margin-bottom:7pt}}
+.views{margin:22px auto 0;width:fit-content;background:var(--bar)}
+.views span{min-width:100px;text-align:center;font-size:.875rem}
+#brief header{padding-top:22px}
+#complete,.views:has(#full:checked)~#brief{display:none}
+.views:has(#full:checked)~#complete{display:block}
+#complete{margin:0 6%;overflow-wrap:anywhere}
+#complete header{margin:0;padding:0;border:0}
+#complete>header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0}
+#complete .role{margin-bottom:0}
+#complete article{margin:0;padding:26px 0;border-top:1px solid var(--line)}
+#complete .span3{float:left;width:23%}
+#complete .span9{margin-left:26%}
+#complete section,#complete p:first-child{margin-top:0}
+#complete section+section{margin-top:24px;padding-top:22px;border-top:1px dashed var(--line)}
+#complete p{max-width:none}
+#complete ul{margin:8px 0 0;padding-left:1.25em}
+#complete li{margin:5px 0}
+#complete li::marker{color:var(--blue)}
+#complete .social ul{margin:0;list-style:none;padding:0}
+.social,.skills{font-size:.92em}
+#complete .skills{display:grid;grid-template-columns:max-content 1fr;gap:.55em 1.3em;margin:0}
+#complete .skills dt{margin:0;color:var(--green)}
+@media screen{#brief .skill-categories dt,#complete .skills dt{color:light-dark(#25282c,#fff);font-weight:700}}
+#complete .skills dd,#complete .spoken-languages{margin:0}
+@media screen and (max-width:640px){
+#complete .skills{display:block}
+#complete .skills dt:not(:first-child){margin-top:.85em}
+#complete .skills dd{margin-top:2px}
+}
+#complete .experience-dates{color:var(--green);font:600 .85em/1.5 monospace}
+#complete .experience-summary{font-style:italic}
+#complete .tech-tags{display:flex;flex-wrap:wrap;gap:5px 6px;padding:0;list-style:none}
+#complete .tech-tags li{margin:0;padding:2px 7px;border:1px solid var(--line);border-radius:3px;background:var(--bar);color:var(--soft);font:.8em/1.45 'DejaVu Sans Mono',monospace}
+@media print{
+#complete .experience-summary{break-inside:avoid}
+#complete .experience-entry .tech-tags{margin:3pt 0;gap:3pt;break-inside:avoid;break-after:avoid}
+#complete .tech-tags li{background:white;color:#263443;padding:1pt 4pt;font-size:8pt}
+}
+summary{cursor:pointer;color:var(--blue);font-weight:600;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:20px 0;display:flex;justify-content:space-between;color:var(--soft);font-size:.875em}
+@media screen and (max-width:800px){
+#complete>header{display:block}
+#complete .social{margin-top:18px}
+#complete .span3{float:none;width:auto}
+#complete .span9{margin:0}
+#complete article{padding:20px 0}
+}
+@media print{
+.views{display:none}
+#brief header{padding-top:0;padding-bottom:6pt}#brief article+article{margin-top:6pt}#brief p{margin:2pt 0}#brief .grid{padding-bottom:0}#brief section{margin-top:7pt}#brief h2{margin-bottom:4pt}#brief time{margin-bottom:1pt}
+#complete{margin:0;font-size:10pt;line-height:1.36}
+#complete>header{padding:0 0 8pt}
+#complete h1{font-size:25pt}
+#complete article{break-inside:auto;padding:10pt 0}
+#complete .span3{float:none;width:auto}
+#complete .span9{margin:0}
+#complete section+section{margin-top:10pt;padding-top:9pt}
+#complete li{margin:2pt 0;break-inside:avoid}
+#complete h2,#complete h3,.experience-project,.experience-dates,.experience-summary,#complete article header{break-after:avoid}
+#complete .education-entry,.skills,#complete article:last-of-type{break-inside:avoid}
+#complete details::details-content{display:block;content-visibility:visible}
+#complete summary,footer a{display:none}
+footer{padding:5pt 0}
+}
+@media print{#complete .span9{display:contents}#complete .experience-entry ul{margin-top:4pt}#complete article header{break-after:avoid-page}#complete .experience-entry{break-inside:auto}#complete .experience-entry li:first-child{break-before:avoid}}
+@media print{#complete article:has(.skills){break-before:page}#complete article:has(.skills),#complete article:has(.spoken-languages){break-inside:avoid}}
+/* Contact glyphs from the original portfolio’s Font Awesome font by Dave Gandy. */
+.contact-icon{width:1.08em;height:1.08em;fill:currentColor;color:var(--blue);flex:none;margin-top:.23em}
+#brief aside p:has(.contact-icon),#complete .social li{display:flex;align-items:flex-start;gap:.6em}
+@media print{.contact-icon{margin-top:.12em}}
+@media screen{.language-name{color:light-dark(#25282c,#fff);font-weight:600}}
+.education-meta{font-style:italic;color:color-mix(in srgb,var(--soft) 72%,var(--ink))}
+.experience-duration{color:var(--green)}
+</style>
+<main id="top">
+<div class="bar"><span class="logo" aria-hidden="true">❯_</span> aleksa@fedora:~/cv
+<fieldset>
+<legend>Color theme</legend>
+<label><input type="radio" name="theme" id="system" value="system" checked><span>System</span></label>
+<label><input type="radio" name="theme" id="light" value="light"><span>Light</span></label>
+<label><input type="radio" name="theme" id="dark" value="dark"><span>Dark</span></label>
+</fieldset></div>
+<fieldset class="views">
+<legend>Document view</legend>
+<label><input type="radio" name="view" id="resume" checked aria-controls="brief"><span>Résumé</span></label>
+<label><input type="radio" name="view" id="full" aria-controls="complete"><span>Full CV</span></label>
+</fieldset>
+<div id="brief">
+<header>
+<h1>Aleksa Matejić</h1>
+<div class="role">Senior Full Stack Developer</div>
+<p>With <strong class="experience-duration"><span id="resume-experience-years">11+</span> years</strong> in software development, my experience spans desktop, mobile, and web applications, evolving into full-stack development and DevOps. I specialize in building and maintaining backend services, improving application performance, and taking ownership of products from development through deployment.</p>
+</header>
+<div class="grid">
+<div>
+<section>
+<h2>Experience</h2>
+<article>
+<time datetime="2024-04">Started Apr 2024</time>
+<h3>Full Stack Developer · Pantone LLC / X-Rite Inc.</h3>
+<p>Reduced average API execution time on <a href="https://connect.pantone.com/">Pantone Connect</a> from 300–500 ms to about 100 ms. Cut a key page’s load time from 2–3 seconds to about 100 ms with code splitting and asynchronous loading.</p>
+<p>Moved infrastructure provisioning to AWS CDK and cut frontend CI/CD runs from over 10 minutes to about 1 minute with caching and fewer build steps.</p>
+</article>
+<article>
+<time>Sep 2019 – Mar 2024</time>
+<h3>Full Stack Developer · <a href="https://www.insidemaps.com/">InsideMaps</a></h3>
+<p>Built Node.js services on AWS and a React app for property scan orders that accounted for at least 30% of company revenue. Reduced financial data processing time from minutes to seconds.</p>
+</article>
+<article>
+<time>Jul 2015 – Sep 2019</time>
+<h3>Desktop &amp; Mobile → Lead Backend Developer · Endava</h3>
+<p>Owned the XMPP component of <a href="https://www.cisco.com/c/en/us/products/unified-communications/expressway-series/index.html">Cisco Expressway</a>, a communications proxy serving over 10 million users. Fixed production defects in C++ and maintained Python regression tests.</p>
+<p>Earlier, built an Android client and vehicle simulator for a connected-car prototype and improved search and accessibility in <a href="https://www.cisco.com/c/en/us/products/unified-communications/jabber-windows/index.html">Cisco Jabber for Windows</a>.</p>
+</article>
+</section>
+<section>
+<h2>Freelance projects</h2>
+<article>
+<time>Jan – Apr 2026</time>
+<h3>Full Stack Product Engineer · <a href="https://annicosmetics.com">ANNI Cosmetics</a></h3>
+<p>Launched a multilingual shop with Next.js, Payload CMS and IPS QR payments. The client can manage products and promotions without deploying code.</p>
+</article>
+<article>
+<time>May – Aug 2024</time>
+<h3>Lead Backend Engineer · BezimeniIT</h3>
+<p>Led backend development of a CMS for a streaming content aggregation platform. Built a multi-tenant REST API with PostgreSQL and tenant-level access controls. Reviewed code and mentored developers.</p>
+</article>
+<article>
+<time>Aug – Sep 2018</time>
+<h3>Desktop Product Engineer · <a href="https://github.com/aleksa-matejic/RekovacInvoiceApp">Invoicing System</a></h3>
+<p>Built a JavaFX and SQLite app for a local business to manage clients, generate invoices and export them as PDFs.</p>
+</article>
+</section>
+</div>
+<aside>
+<section>
+<h2>Contact</h2>
+<p><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(20 1728) scale(1 -1)" d="M0 809.5q2 15.5 14 26.5l867 710q27 20 59 21q33 0 59 -21l240 -196v102q0 16 11.5 27.5t27.5 11.5h223q16 0 26.5 -11.5t10.5 -27.5v-348l328 -268q12 -10 14 -25.5t-8 -28.5l-45 -53q-10 -14 -29 -14h-65q-16 0 -25 8l-743 608q-25 20 -50 0l-743 -608q-8 -8 -25 -8 h-65q-18 0 -29 14l-45 53q-10 12 -8 27.5zM266 76v622l674 553l674 -553v-622q0 -33 -21.5 -54.5t-54.5 -21.5h-422v498h-352v-498h-422q-33 0 -54.5 21.5t-21.5 54.5z"/></svg>Belgrade, Serbia</p>
+<p><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(38 1728) scale(1 -1)" d="M0 115v905q10 -10 20.5 -17.5t20.5 -15.5q129 -96 256 -191.5t252 -195.5q39 -31 82 -62.5t89 -57t96.5 -41t103.5 -15.5q55 0 105 15.5t96 40t89 56t84 64.5q125 100 252 195.5t256 191.5q10 8 20.5 15.5t20.5 17.5v-905q0 -47 -33.5 -81t-80.5 -34h-1614q-47 0 -81 34 t-34 81zM2 1434q0 41 36 71.5t77 30.5h1614q41 0 76.5 -30.5t35.5 -71.5q0 -31 -18.5 -69t-45 -75t-57 -67.5t-53.5 -48.5q-123 -92 -241.5 -182.5t-239.5 -182.5q-25 -18 -57.5 -45t-67.5 -51.5t-71 -42t-66 -17.5h-2h-2q-31 0 -67 17.5t-70.5 42t-67.5 51.5t-58 45 q-121 92 -239.5 182t-241.5 183q-23 18 -53.5 48.5t-57 67.5t-45 75t-18.5 69z"/></svg><a href="mailto:aljosa.gk@gmail.com">aljosa.gk@gmail.com</a></p>
+<p><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(161 1728) scale(1 -1)" d="M0 1169q0 55 14.5 114.5t43 114t68.5 98.5t93 69q12 -2 26.5 0t26.5 2q10 0 30 -1l40 -2t38.5 -4.5t27.5 -7.5q8 -6 15 -18t12 -26.5t9.5 -30t8.5 -25.5q6 -18 23.5 -65.5t35.5 -97.5t32.5 -93t14.5 -53q0 -37 -24.5 -68t-54 -57.5t-54.5 -50t-25 -45.5q0 -20 16.5 -49 t26.5 -46q84 -145 188.5 -248.5t252.5 -187.5q18 -10 45.5 -27.5t50.5 -17.5t52.5 32t60 70.5t62 70.5t58.5 32q10 0 51.5 -22.5t89.5 -50t93 -55.5t61 -36q16 -10 46 -25.5t40 -35.5q2 -6 2 -23q0 -16 -3 -36.5t-8 -43t-12 -43t-13 -35.5q-18 -39 -59.5 -71.5t-92.5 -55 t-104.5 -36t-92.5 -13.5q-80 0 -153.5 25.5t-145.5 54.5q-123 45 -232.5 118t-203.5 164t-175 196.5t-144 215.5q-25 41 -52.5 95.5t-51 112t-39 113.5t-15.5 105z"/></svg><a href="tel:+381642491898">+381 64 24 91 898</a></p>
+<p><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(172 1728) scale(1 -1)" d="M0 1376q0 39 15.5 74t41 60.5t60 41t73.5 15.5t74 -15.5t61.5 -41t41 -60.5t14.5 -74t-14.5 -73.5t-41 -60t-61.5 -41t-74 -15.5t-73.5 15.5t-60 41t-41 60t-15.5 73.5zM10 41v991q0 16 12.5 28.5t28.5 12.5h281q16 0 28.5 -12t12.5 -29v-991q0 -16 -12.5 -28.5 t-28.5 -12.5h-281q-16 0 -28.5 12.5t-12.5 28.5zM524 41v991q0 16 12.5 28.5t28.5 12.5h273q33 0 37 -25.5t4 -48.5q57 53 129.5 76t150.5 23q190 0 304 -95.5t114 -293.5v-668q0 -16 -12.5 -28.5t-28.5 -12.5h-289q-16 0 -27.5 12.5t-11.5 28.5v604q0 76 -27.5 116 t-111.5 40q-53 0 -89 -17.5t-56.5 -47t-28.5 -70.5t-8 -88v-537q0 -16 -12.5 -28.5t-28.5 -12.5h-281q-16 0 -28.5 12.5t-12.5 28.5z"/></svg><a href="https://www.linkedin.com/in/aleksa-matejic-127695167/">LinkedIn profile</a></p>
+<p><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(161 1728) scale(1 -1)" d="M0 768q0 166 62.5 311.5t171 254t254 171t311.5 62.5t311 -62.5t254 -171t171 -254t62 -311.5t-62 -311.5t-171 -254t-254 -171t-311 -62.5t-311.5 62.5t-254 171t-171 254t-62.5 311.5zM240 768q0 -117 44 -218t119.5 -177t177 -120t218.5 -44t218 44t177 120t120 177 t44 218t-44 218t-120 177t-177.5 120t-217.5 44q-117 0 -218.5 -44t-177 -120t-119.5 -177t-44 -218zM414 743q10 25 37 25h208v358q0 16 11.5 28.5t27.5 12.5h201q16 0 27.5 -12t11.5 -29v-358h209q27 0 37 -25t-10 -43l-347 -346q-14 -10 -28 -10t-29 10l-346 346 q-20 18 -10 43z"/></svg><a href="https://drive.google.com/uc?export=download&id=152A15zScJ-uMLSjrURPq9csHjdp-_AJk" target="_blank" rel="noopener">Download résumé</a></p>
+</section>
+<section>
+<h2>Skills</h2>
+<dl class="skill-categories">
+<dt>Languages</dt><dd>TypeScript, JavaScript, C++, Python, C#</dd>
+<dt>Web</dt><dd>Node.js, React, Next.js, Payload CMS</dd>
+<dt>Databases</dt><dd>PostgreSQL, MongoDB, MySQL, SQLite, DynamoDB</dd>
+<dt>Infrastructure</dt><dd>AWS Lambda, AWS CDK, Docker, CI/CD, GitHub Actions workflows, Jenkins, Azure, Vercel</dd>
+<dt>Testing</dt><dd>Jest, API integration tests</dd>
+<dt>Version Control</dt><dd>Git, SVN</dd>
+</dl>
+</section>
+<section>
+<h2>Education</h2>
+<p class="education-meta">School of Electrical and Computer Engineering of Applied Studies, Belgrade</p>
+<dl>
+<dt><strong>Master of Applied Science (MASc)</strong>&nbsp;·&nbsp;<time>2023</time></dt><dd>Computer Engineering</dd>
+<dt><strong>Postgraduate Specialist in Applied Science</strong>&nbsp;·&nbsp;<time>2017</time></dt><dd>Information and Communication Systems Security</dd>
+<dt><strong>Bachelor of Applied Science (BASc)</strong>&nbsp;·&nbsp;<time>2015</time></dt><dd>Computer Science</dd>
+</dl>
+</section>
+<section>
+<h2>Languages</h2>
+<p><span class="language-name">English</span> · Fluent<br><span class="language-name">Spanish</span> · Basic<br><span class="language-name">Serbian</span> · Native</p>
+</section>
+</aside>
+</div>
+</div>
+<div id="complete">
 			<header class="row-fluid">
 				<div class="title span7">
 					<h1>Aleksa Matejić</h1>
-					<h2>Senior Full Stack Developer</h2>
+					<div class="role">Senior Full Stack Developer</div>
 				</div>
 				<div class="social offset1 span4">
 					<ul>
-						<li><i class="icon-home"></i> Belgrade, Serbia</li>
-						<li><i class="icon-phone"></i> (+381) 64 24 91 898</li>
-						<li><i class="icon-envelope-alt"></i> <a href="mailto:aljosa.gk@gmail.com">aljosa.gk@gmail.com</a></li>
-						<li><i class="icon-linkedin"></i><a href="https://www.linkedin.com/in/aleksa-matejic-127695167/" target="_blank" rel="noopener">Linkedin profile</a></li>
-						<li><i class="icon-download"></i><a href="https://drive.google.com/uc?export=download&id=152A15zScJ-uMLSjrURPq9csHjdp-_AJk" target="_blank" rel="noopener">Download CV</a></li>
+						<li><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(20 1728) scale(1 -1)" d="M0 809.5q2 15.5 14 26.5l867 710q27 20 59 21q33 0 59 -21l240 -196v102q0 16 11.5 27.5t27.5 11.5h223q16 0 26.5 -11.5t10.5 -27.5v-348l328 -268q12 -10 14 -25.5t-8 -28.5l-45 -53q-10 -14 -29 -14h-65q-16 0 -25 8l-743 608q-25 20 -50 0l-743 -608q-8 -8 -25 -8 h-65q-18 0 -29 14l-45 53q-10 12 -8 27.5zM266 76v622l674 553l674 -553v-622q0 -33 -21.5 -54.5t-54.5 -21.5h-422v498h-352v-498h-422q-33 0 -54.5 21.5t-21.5 54.5z"/></svg>Belgrade, Serbia</li>
+						<li><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(38 1728) scale(1 -1)" d="M0 115v905q10 -10 20.5 -17.5t20.5 -15.5q129 -96 256 -191.5t252 -195.5q39 -31 82 -62.5t89 -57t96.5 -41t103.5 -15.5q55 0 105 15.5t96 40t89 56t84 64.5q125 100 252 195.5t256 191.5q10 8 20.5 15.5t20.5 17.5v-905q0 -47 -33.5 -81t-80.5 -34h-1614q-47 0 -81 34 t-34 81zM2 1434q0 41 36 71.5t77 30.5h1614q41 0 76.5 -30.5t35.5 -71.5q0 -31 -18.5 -69t-45 -75t-57 -67.5t-53.5 -48.5q-123 -92 -241.5 -182.5t-239.5 -182.5q-25 -18 -57.5 -45t-67.5 -51.5t-71 -42t-66 -17.5h-2h-2q-31 0 -67 17.5t-70.5 42t-67.5 51.5t-58 45 q-121 92 -239.5 182t-241.5 183q-23 18 -53.5 48.5t-57 67.5t-45 75t-18.5 69z"/></svg><a href="mailto:aljosa.gk@gmail.com">aljosa.gk@gmail.com</a></li>
+						<li><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(161 1728) scale(1 -1)" d="M0 1169q0 55 14.5 114.5t43 114t68.5 98.5t93 69q12 -2 26.5 0t26.5 2q10 0 30 -1l40 -2t38.5 -4.5t27.5 -7.5q8 -6 15 -18t12 -26.5t9.5 -30t8.5 -25.5q6 -18 23.5 -65.5t35.5 -97.5t32.5 -93t14.5 -53q0 -37 -24.5 -68t-54 -57.5t-54.5 -50t-25 -45.5q0 -20 16.5 -49 t26.5 -46q84 -145 188.5 -248.5t252.5 -187.5q18 -10 45.5 -27.5t50.5 -17.5t52.5 32t60 70.5t62 70.5t58.5 32q10 0 51.5 -22.5t89.5 -50t93 -55.5t61 -36q16 -10 46 -25.5t40 -35.5q2 -6 2 -23q0 -16 -3 -36.5t-8 -43t-12 -43t-13 -35.5q-18 -39 -59.5 -71.5t-92.5 -55 t-104.5 -36t-92.5 -13.5q-80 0 -153.5 25.5t-145.5 54.5q-123 45 -232.5 118t-203.5 164t-175 196.5t-144 215.5q-25 41 -52.5 95.5t-51 112t-39 113.5t-15.5 105z"/></svg><a href="tel:+381642491898">(+381) 64 24 91 898</a></li>
+						<li><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(172 1728) scale(1 -1)" d="M0 1376q0 39 15.5 74t41 60.5t60 41t73.5 15.5t74 -15.5t61.5 -41t41 -60.5t14.5 -74t-14.5 -73.5t-41 -60t-61.5 -41t-74 -15.5t-73.5 15.5t-60 41t-41 60t-15.5 73.5zM10 41v991q0 16 12.5 28.5t28.5 12.5h281q16 0 28.5 -12t12.5 -29v-991q0 -16 -12.5 -28.5 t-28.5 -12.5h-281q-16 0 -28.5 12.5t-12.5 28.5zM524 41v991q0 16 12.5 28.5t28.5 12.5h273q33 0 37 -25.5t4 -48.5q57 53 129.5 76t150.5 23q190 0 304 -95.5t114 -293.5v-668q0 -16 -12.5 -28.5t-28.5 -12.5h-289q-16 0 -27.5 12.5t-11.5 28.5v604q0 76 -27.5 116 t-111.5 40q-53 0 -89 -17.5t-56.5 -47t-28.5 -70.5t-8 -88v-537q0 -16 -12.5 -28.5t-28.5 -12.5h-281q-16 0 -28.5 12.5t-12.5 28.5z"/></svg><a href="https://www.linkedin.com/in/aleksa-matejic-127695167/" target="_blank" rel="noopener">Linkedin profile</a></li>
+						<li><svg class="contact-icon" aria-hidden="true" focusable="false" viewBox="0 0 1920 1920"><path transform="translate(161 1728) scale(1 -1)" d="M0 768q0 166 62.5 311.5t171 254t254 171t311.5 62.5t311 -62.5t254 -171t171 -254t62 -311.5t-62 -311.5t-171 -254t-254 -171t-311 -62.5t-311.5 62.5t-254 171t-171 254t-62.5 311.5zM240 768q0 -117 44 -218t119.5 -177t177 -120t218.5 -44t218 44t177 120t120 177 t44 218t-44 218t-120 177t-177.5 120t-217.5 44q-117 0 -218.5 -44t-177 -120t-119.5 -177t-44 -218zM414 743q10 25 37 25h208v358q0 16 11.5 28.5t27.5 12.5h201q16 0 27.5 -12t11.5 -29v-358h209q27 0 37 -25t-10 -43l-347 -346q-14 -10 -28 -10t-29 10l-346 346 q-20 18 -10 43z"/></svg><a href="https://drive.google.com/uc?export=download&id=152A15zScJ-uMLSjrURPq9csHjdp-_AJk" target="_blank" rel="noopener">Download résumé</a></li>
 					</ul>
 				</div>
 			</header>
 			<article class="row-fluid">
 				<header class="span3">
-					<h3>Summary</h3>
+					<h2>Summary</h2>
 				</header>
 				<div class="span9 ">
 					<p class="welcome">
@@ -51,11 +266,11 @@
 			</article>
 			<article class="row-fluid">
 				<header class="span3">
-					<h3>Domain Experience</h3>
+					<h2>Domain Experience</h2>
 				</header>
 				<div class="span9 ">
 					<p class="welcome">
-						Digital color and design tooling (Pantone Connect), enterprise property-scanning operations for single-family real estate (InsideMaps), unified communications at scale (Cisco Expressway XMPP and Jabber for Windows), connected-vehicle / IoT prototypes, and client-facing freelance work including e-commerce, multi-tenant CMS, and a desktop invoicing system.
+						Digital color and design tooling (Pantone Connect), enterprise property-scanning operations for single-family real estate (InsideMaps), unified communications at scale (Cisco Expressway XMPP and Cisco Jabber for Windows), connected-vehicle / IoT prototypes, and client-facing freelance work including e-commerce, multi-tenant CMS, and a desktop invoicing system.
 					</p>
 					<details class="domain-details">
 						<summary>More about these domains</summary>
@@ -73,14 +288,22 @@
 			</article>
 			<article class="row-fluid">
 				<header class="span3">
-					<h3>Work Experience</h3>
+					<h2>Work Experience</h2>
 				</header>
 				<div class="span9">
 					<section class="experience-entry">
-						<h4>Full Stack Developer, Pantone LLC / X-Rite Inc.</h4>
+						<h3>Full Stack Developer, Pantone LLC / X-Rite Inc.</h3>
 						<p class="experience-project"><a href="https://connect.pantone.com/" target="_blank" rel="noopener">Pantone Connect</a></p>
 						<p class="experience-dates">April 2024 - Present</p>
-						<p class="experience-summary">Own feature delivery, Node.js services, and AWS infrastructure for Pantone Connect (TypeScript, Node, React, AWS Lambda, AWS CDK).</p>
+						<p class="experience-summary">Own feature delivery, Node.js services, and AWS infrastructure for Pantone Connect.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>TypeScript</li>
+							<li>JavaScript</li>
+							<li>Node.js</li>
+							<li>React</li>
+							<li>DynamoDB</li>
+							<li>CI/CD</li>
+						</ul>
 						<ul>
 							<li>Reduced average API route execution time from roughly 300–500 ms to about 100 ms.</li>
 							<li>Cut load time for a key page from roughly 2–3 seconds to about 100 ms through code splitting and asynchronous loading.</li>
@@ -93,10 +316,18 @@
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Full Stack Product Engineer, Independent</h4>
+						<h3>Full Stack Product Engineer, Independent</h3>
 						<p class="experience-project"><a href="https://annicosmetics.com" target="_blank" rel="noopener">ANNI Cosmetics</a></p>
 						<p class="experience-dates">January 2026 - April 2026 · Freelance</p>
-						<p class="experience-summary">Defined, designed, built, and launched a direct-to-consumer e-commerce platform for a natural cosmetics brand (Next, TypeScript, Node, Payload CMS, MongoDB).</p>
+						<p class="experience-summary">Defined, designed, built, and launched a direct-to-consumer e-commerce platform for a natural cosmetics brand.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>Next.js</li>
+							<li>TypeScript</li>
+							<li>Node.js</li>
+							<li>Payload CMS</li>
+							<li>MongoDB</li>
+							<li>Vercel</li>
+						</ul>
 						<ul>
 							<li>Scoped and prioritized the product with the client, then built a responsive shop with a mobile-first purchase flow.</li>
 							<li>Designed the data model and CMS so the client can update products, promotions, and content without a code deploy.</li>
@@ -105,9 +336,16 @@
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Lead Backend Engineer, BezimeniIT</h4>
+						<h3>Lead Backend Engineer, BezimeniIT</h3>
 						<p class="experience-dates">May 2024 - August 2024 · Freelance, part-time</p>
-						<p class="experience-summary">Led backend engineering for a multi-tenant CMS (TypeScript, Payload CMS, PostgreSQL, Azure, Docker).</p>
+						<p class="experience-summary">Led backend development of a CMS for a streaming content aggregation platform.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>TypeScript</li>
+							<li>Payload CMS</li>
+							<li>PostgreSQL</li>
+							<li>Azure</li>
+							<li>Docker</li>
+						</ul>
 						<ul>
 							<li>Architected and built a multi-tenant CMS with a REST API, tenant-level access controls, and a PostgreSQL schema designed for growth.</li>
 							<li>Added Docker-based local database setup and worked with the solution architect on frontend/backend build and deployment workflows.</li>
@@ -115,10 +353,19 @@
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Full Stack Developer, InsideMaps Inc.</h4>
+						<h3>Full Stack Developer, InsideMaps Inc.</h3>
 						<p class="experience-project"><a href="https://www.insidemaps.com/" target="_blank" rel="noopener">InsideMaps</a></p>
 						<p class="experience-dates">September 2019 - March 2024</p>
-						<p class="experience-summary">Built and optimized backend services, workers, and integrations for an enterprise scanning platform used by a large single-family REIT (JavaScript, TypeScript, Node, React, MongoDB, AWS, Docker).</p>
+						<p class="experience-summary">Built and optimized backend services, workers, and integrations for an enterprise scanning platform used by a large single-family REIT.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>JavaScript</li>
+							<li>TypeScript</li>
+							<li>Node.js</li>
+							<li>React</li>
+							<li>MongoDB</li>
+							<li>AWS</li>
+							<li>Docker</li>
+						</ul>
 						<ul>
 							<li>Designed and implemented Node.js services, workers, and Dockerized workloads on AWS; introduced API performance monitoring to find and fix slow endpoints.</li>
 							<li>Built a React scan-ordering application that supported orders accounting for at least 30% of company revenue; added shipping and financial dashboards and integrated UPS and Virtuance.</li>
@@ -127,10 +374,15 @@
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Lead Backend Developer, Endava LLC (Contractor for Cisco Systems Inc.)</h4>
+						<h3>Lead Backend Developer, Endava LLC (Contractor for Cisco Systems Inc.)</h3>
 						<p class="experience-project"><a href="https://www.cisco.com/c/en/us/products/unified-communications/expressway-series/index.html" target="_blank" rel="noopener">Cisco Unified Communications Expressway</a></p>
 						<p class="experience-dates">July 2017 - September 2019</p>
-						<p class="experience-summary">Primary owner of the XMPP backend component for Cisco Expressway, a communications proxy serving over 10 million users (C++, Python).</p>
+						<p class="experience-summary">Primary owner of the XMPP backend component for Cisco Expressway, a communications proxy serving over 10 million users.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>C++</li>
+							<li>Python</li>
+							<li>XMPP</li>
+						</ul>
 						<ul>
 							<li>Took ownership of the component from the client and remained the primary developer as the team grew.</li>
 							<li>Debugged and fixed customer-reported defects in core functionality; served as last-line escalation and on-call support for customers and the CSS team.</li>
@@ -139,20 +391,32 @@
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Desktop Product Engineer, Independent</h4>
+						<h3>Desktop Product Engineer, Independent</h3>
 						<p class="experience-project"><a href="https://github.com/aleksa-matejic/RekovacInvoiceApp" target="_blank" rel="noopener">Invoicing System</a></p>
 						<p class="experience-dates">August 2018 - September 2018 · Freelance</p>
-						<p class="experience-summary">Delivered a desktop invoicing app for a local business, from requirements through delivery (Java FX, SQLite).</p>
+						<p class="experience-summary">Delivered a desktop invoicing app for a local business, from requirements through delivery.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>JavaFX</li>
+							<li>SQLite</li>
+						</ul>
 						<ul>
 							<li>Gathered requirements with the client and built an authenticated desktop app for managing clients and generating invoices.</li>
 							<li>Added SQLite persistence and PDF/document export so invoices could be stored, printed, and shared without manual rework.</li>
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Software Engineer, Desktop &amp; Mobile, Endava LLC</h4>
+						<h3>Software Engineer, Desktop &amp; Mobile, Endava LLC</h3>
 						<p class="experience-project">Connected Car</p>
 						<p class="experience-dates">December 2016 - July 2017</p>
-						<p class="experience-summary">Architected and built the desktop simulator and the full Android client for a connected-car IoT proof of concept (Java FX, Android, WebSocket, SQLite, PostgreSQL).</p>
+						<p class="experience-summary">Architected and built the desktop simulator and the full Android client for a connected-car IoT proof of concept.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>JavaFX</li>
+							<li>Android</li>
+							<li>WebSocket</li>
+							<li>SQLite</li>
+							<li>PostgreSQL</li>
+							<li>Google Maps</li>
+						</ul>
 						<ul>
 							<li>Designed and implemented the full Android application end to end - authentication, real-time vehicle location and metrics, and driving history - so users could track the vehicle from the phone.</li>
 							<li>Built a Java FX vehicle simulator with generated telemetry and Google Maps so the team could test without a physical OBD connector.</li>
@@ -161,10 +425,14 @@
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Software Developer, Windows Desktop, Endava LLC (Contractor for Cisco Systems Inc.)</h4>
+						<h3>Software Developer, Windows Desktop, Endava LLC (Contractor for Cisco Systems Inc.)</h3>
 						<p class="experience-project"><a href="https://www.cisco.com/c/en/us/products/unified-communications/jabber-windows/index.html" target="_blank" rel="noopener">Cisco Jabber for Windows</a></p>
 						<p class="experience-dates">July 2015 - December 2016</p>
-						<p class="experience-summary">Contributed across development, testing, and escalation support for Cisco Jabber for Windows (C++, C#), used by more than 10 million users.</p>
+						<p class="experience-summary">Contributed across development, testing, and escalation support for Cisco Jabber for Windows, used by more than 10 million users.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>C++</li>
+							<li>C#</li>
+						</ul>
 						<ul>
 							<li>Handled feature work, manual and automated testing, on-call, and customer escalations.</li>
 							<li>Built C# test automation that improved release confidence and reduced manual testing cost.</li>
@@ -172,97 +440,83 @@
 						</ul>
 					</section>
 					<section class="experience-entry">
-						<h4>Teaching Associate, The School of Electrical and Computer Engineering of Applied Studies</h4>
+						<h3>Teaching Associate, The School of Electrical and Computer Engineering of Applied Studies</h3>
 						<p class="experience-dates">October 2014 - February 2015</p>
-						<p class="experience-summary">Taught microcontroller labs (Assembly for Motorola 68HC11), supported lab maintenance, and helped organize exams.</p>
+						<p class="experience-summary">Taught microcontroller labs, supported lab maintenance, and helped organize exams.</p>
+						<ul class="tech-tags" role="list" aria-label="Technologies">
+							<li>Assembly for Motorola 68HC11</li>
+						</ul>
 					</section>
 				</div>
 			</article>
 			<article class="row-fluid">
 				<header class="span3">
-					<h3>Skills</h3>
+					<h2>Skills</h2>
 				</header>
 				<div class="span9">
-					<div class="row-fluid skills">
-						<ul class="span4">
-							<li>
-								<h4>Programming</h4>
-							</li>
-							<li><b>TypeScript, JavaScript</b></li>
-							<li><b>Node.js, React, Next.js</b></li>
-							<li><b>HTML, CSS</b></li>
-							<li><b>C, C++</b></li>
-							<li><b>Python, C#</b></li>
-							<li><b>Java FX, Android</b></li>
-						</ul>
-						<ul class="span4">
-							<li>
-								<h4>Additional</h4>
-							</li>
-							<li><b>Databases</b> - MongoDB, PostgreSQL, MySQL, SQLite</li>
-							<li><b>Cloud / IaC</b> - AWS (Lambda, CDK, EC2, S3, SQS, ECS, ECR), Azure, Vercel</li>
-							<li><b>DevOps</b> - Docker, CI/CD, Jenkins</li>
-							<li><b>CMS</b> - Payload CMS</li>
-							<li><b>Testing</b> - Jest, API integration tests</li>
-							<li><b>Versioning</b> - Git</li>
-						</ul>
-						<ul class="span4">
-							<li>
-								<h4>Languages</h4>
-							</li>
-							<li><b>English</b> - Fluent</li>
-							<li><b>Spanish</b> - Basic</li>
-							<li><b>Serbian</b> - Native</li>
-						</ul>
-					</div>
+					<dl class="skills">
+						<dt>Languages</dt><dd>TypeScript, JavaScript, C++, C, Python, C#</dd>
+						<dt>Web</dt><dd>Node.js, React, Next.js, HTML, CSS, Payload CMS</dd>
+						<dt>Desktop &amp; Mobile</dt><dd>JavaFX, Android</dd>
+						<dt>Databases</dt><dd>PostgreSQL, MongoDB, MySQL, SQLite, DynamoDB</dd>
+						<dt>Cloud &amp; IaC</dt><dd>AWS (Lambda, CDK, EC2, S3, SQS, ECS, ECR), Azure, Vercel</dd>
+						<dt>DevOps</dt><dd>Docker, CI/CD, GitHub Actions, Jenkins</dd>
+						<dt>Testing</dt><dd>Jest, API integration tests</dd>
+						<dt>Version Control</dt><dd>Git, SVN</dd>
+					</dl>
 				</div>
 			</article>
 			<article class="row-fluid">
 				<header class="span3">
-					<h3>Education</h3>
+					<h2>Languages</h2>
+				</header>
+				<div class="span9">
+					<p class="spoken-languages"><span class="language-name">English</span>&nbsp;(Fluent) · <span class="language-name">Spanish</span>&nbsp;(Basic) · <span class="language-name">Serbian</span>&nbsp;(Native)</p>
+				</div>
+			</article>
+			<article class="row-fluid">
+				<header class="span3">
+					<h2>Education</h2>
 				</header>
 				<div class="span9">
 					<section class="education-entry">
-						<h4>Master of Applied Science (MASc), Computer Engineering</h4>
-						<p class="education-meta">The School of Electrical and Computer Engineering of Applied Studies, Belgrade, Sept. 2023</p>
+						<h3><strong>Master of Applied Science (MASc)</strong>, Computer Engineering</h3>
+						<p class="education-meta">The School of Electrical and Computer Engineering of Applied Studies, Belgrade</p>
+						<p class="experience-dates">September 2023</p>
 					</section>
 					<section class="education-entry">
-						<h4>Specialized Bachelor of Applied Science, Information and Communication Systems Security</h4>
-						<p class="education-meta">The School of Electrical and Computer Engineering of Applied Studies, Belgrade, Sept. 2017</p>
+						<h3><strong>Postgraduate Specialist in Applied Science</strong>, Information and Communication Systems Security</h3>
+						<p class="education-meta">The School of Electrical and Computer Engineering of Applied Studies, Belgrade</p>
+						<p class="experience-dates">September 2017</p>
 					</section>
 					<section class="education-entry">
-						<h4>Bachelor of Applied Science (BASc), Computer Science</h4>
-						<p class="education-meta">The School of Electrical and Computer Engineering of Applied Studies, Belgrade, Sept. 2015</p>
+						<h3><strong>Bachelor of Applied Science (BASc)</strong>, Computer Science</h3>
+						<p class="education-meta">The School of Electrical and Computer Engineering of Applied Studies, Belgrade</p>
+						<p class="experience-dates">September 2015</p>
 					</section>
-					<!--
-					<section class="education-entry">
-						<h4>Electrical Engineer of Vehicle Electronics (High School Degree)</h4>
-						<p class="education-meta">The School of Electrical Engineering "Rade Končar" in Belgrade</p>
-						<p class="education-meta">Sept. 2008 - June 2012</p>
-					</section>
-					<section class="education-entry">
-						<h4>Basic Music Education (Primary School Degree)</h4>
-						<p class="education-meta">Music School “Josif Marinković” in Belgrade</p>
-						<p class="education-meta">Sept. 2005 - June 2010</p>
-					</section>
-					-->
+					
 				</div>
 			</article>
 			<article class="row-fluid">
 				<header class="span3">
-					<h3>Other interests</h3>
+					<h2>Other interests</h2>
 				</header>
 				<div class="span9 ">
 					<p class="welcome">Enthusiastic about music, I play both the guitar and bass for various bands, currently recording an album with one. I explore my interest in music and video production by recording covers for YouTube. Beyond music, I enjoy attending festivals, reading, and watching movies. I'm also a passionate gamer, diving into mobile AR games like Ingress, PokemonGO, and Mobile Legends. Alongside my digital pursuits, I find joy in gardening and indoor plant care. Inspired by moments, I occasionally write songs, adding another layer to my creative journey.</p>
 					<br>
 				</div>
 			</article>
-			<!-- Footer -->
+			
 			<footer>
-				&copy; 2026 Aleksa Matejić <!--a href="#" onclick="javascript:window.print();">Print</a> | --><a href="#top">To top <i class="icon-arrow-up"></i></a>
+				&copy; 2026 Aleksa Matejić <a href="#top">To top </a>
 			</footer>
-		</section>
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.8/jquery.min.js"></script>
-		<script src="javascripts/main.js"></script>
-	</body>
+</div>
+</main>
+<script>
+  const experience = document.getElementById('experience-years');
+  const [year, month] = experience.dataset.start.split('-').map(Number);
+  const today = new Date();
+  const years = today.getFullYear() - year - (today.getMonth() + 1 < month ? 1 : 0);
+  experience.textContent = document.getElementById('resume-experience-years').textContent = years + '+';
+</script>
 </html>
